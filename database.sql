@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS marcas_ganado;
+USE marcas_ganado;
+
+CREATE TABLE IF NOT EXISTS herrajes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    features BLOB NOT NULL,
+    tags TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
